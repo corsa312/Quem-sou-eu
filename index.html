@@ -1,61 +1,154 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="style.css">
-        <title>Autobiografia</title>
-    </head>
-    <body>
-        <header>
-            <h1>Quem sou eu?</h1>
-        </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Perfil Estilo LinkedIn</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="card">
+      <div class="banner">
+        <img
+          src="banner.png"
+          alt="Banner"
+        />
+      </div>
 
-        <main>
-            <section>
-                <h2>Dados pessoais:</h2>
-                <p>Meu nome é <strong>Vinícius Otávio de Pieri Machado</strong></p>
-                <p>Estou formando em <B>Programação e Desenvolvimento de Sistema</B></p>
-                <p>Estudo no colégio UNIDADE POLO DE ARAPONGAS</p>
-                
-                <div>
-                    <h3>Uma foto de mim</h3>
-                    <img src="eu.png" alt="uma foto de mim">
-                </div>
-            </section>
-    
-            <section>
-                <h2>Coisas que eu gosto:</h2>
-                <ul>
-                    <li>Jogar jogos</li>
-                    <li>Assistir filmes</li>
-                    <li>Conversar com amigos</li>
-                    <li>Dar risada</li> 
-                    <li>risoles de carne</li>   
-                </ul>
-            </section>
-    
-            <section>
-                <h2>Coisas que eu não gosto (em ordem):</h2>
-                <ol>
-                    <li>Ping ruim</li>
-                    <li>Brigar</li>
-                    <li>Me mandarem fazer uma coisa que eu estava indo fazer</li>
-                </ol>
-            </section>
-    
-            <section>
-                <h2>Uns app que gosto de acessar é:</h2>
-                <a href="https://open.spotify.com/intl-pt" target="_blank">Spotify</a>
-                <a href="https://www.instagram.com/" target="_blank">Instagram</a>
-                <a href="https://www.youtube.com/" target="_blank">Youtube</a>
-            </section>
-        </main>
+      <div class="perfil">
+        <img
+          src="eu.png"
+          alt="Foto de Perfil"
+          class="foto-perfil"
+        />
 
-        <footer>
-            <p>Atividade desenvolvida durante o curso de Fundamentos de Tecnologias Web</p>
-        </footer>
+        <div class="info">
+          <h1>Vinicius Otávio <span class="icon-linkedin">in</span></h1>
+          <p class="cargo">Estudante</p>
+          <p class="local">
+            Arapongas, Paraná
+          </p>
+          <p class="conexoes">3 conexões</p>
 
-        <script src="main.js"></script>
-    </body>
+          <!-- 🧩 NOVA PARTE - FORMAÇÃO -->
+          <div class="formacao">
+            <p>
+              Estou formando em
+              <strong>Programação e Desenvolvimento de Sistema</strong>
+            </p>
+            <p>Estudo no colégio <strong>UNIDADE POLO DE ARAPONGAS</strong></p>
+          </div>
+
+          <div class="botoes">
+            <button class="btn-principal">Enviar mensagem</button>
+            <button class="btn-secundario">Seguir</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <main class="container">
+      <section class="secao">
+        <h2>👥 Amigos</h2>
+        <div class="amigos">
+          <div class="amigo">
+            <img src="manco.png" alt="amigo1" />
+            <p>Anthony Barusso</p>
+          </div>
+          <div class="amigo">
+            <img src="kawan.png" alt="amigo2" />
+            <p>Kawan Luz</p>
+          </div>
+          <div class="amigo">
+            <img src="algo.jpg" alt="amigo3" />
+            <p>Kethallyn</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="secao">
+        <h2>🎯 Coisas que eu gosto</h2>
+        <ul>
+          <li>Jogar com amigos</li>
+          <li>Sair de casa(as vez)</li>
+          <li>Dar risada</li>
+          <li>Escondidinho de carne</li>
+          <li>Me mandarem fazer uma coisa que eu estava indo fazer</li>
+        </ul>
+      </section>
+
+      <section class="secao">
+        <h2>🚫 Coisas que eu não gosto</h2>
+        <ul>
+          <li>pessoa chata</li>
+          <li>Procrastinação</li>
+          <li>Brigar</li>
+        </ul>
+      </section>
+
+      <section class="secao">
+        <h2>🎵 Músicas favoritas</h2>
+        <div class="itens">
+          <a href="https://www.youtube.com/watch?v=H_Gt0heGV-4" target="_blank">
+            <img src="https://images.genius.com/1160c2ae372c6152cf635dfd4380f44d.1000x1000x1.jpg" alt="Spark in the Dark" />
+            <p>Spark in the Dark</p>
+          </a>
+          <a href="https://www.youtube.com/watch?v=TjXp4pusTXo" target="_blank">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN-IQh6sSGOXnF_XbXV_JPiXhR1NYbSj59tw&s" alt="sands of time 2011" />
+            <p>Sands of time 2011</p>
+          </a>
+          <a href="https://www.youtube.com/watch?v=nbK-9k4DfUU" target="_blank">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkLqw1i-Vt6wuc3Mioh-lxslZePNvnlphQhQ&s" alt="Minimal Love" />
+            <p>Minimal Love</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="secao">
+        <h2>🎮 Jogos favoritos</h2>
+        <div class="itens">
+          <a href="https://www.beamng.com/game/" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/en/6/6c/BeamNGdrive_cover.png" alt="bng" />
+            <p>Beamng Drive</p>
+          </a>
+          <a href="https://www.roblox.com/games/3339374541" target="_blank">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRobLOkw1AsfStT1v0nu4kuMmgSekF3KA-HEQ&s" alt="mnrt" />
+            <p>Midnight Racing Tokyo (Roblox)</p>
+          </a>
+          <a href="https://umamusume.com/" target="_blank">
+            <img src="https://umamusume.com/_app/immutable/assets/kv.95F8Qc_S.png" alt="uma" />
+            <p>Uma musume</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="secao">
+        <h2>📱 Apps preferidos</h2>
+        <div class="itens">
+          <a href="https://open.spotify.com" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Spotify_logo_without_text.svg" alt="Spotify" />
+            <p>Spotify</p>
+          </a>
+          <a href="https://www.youtube.com/" target="_blank">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtSsD_I85MznoyUIZXUHaRBzfiRPL4DNZhjw&s" alt="Youtube" />
+            <p>Youtube</p>
+          </a>
+          <a href="https://discord.com" target="_blank">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROUST4RKt42EfYGatQecAsirMI837zfKSbpQ&s" alt="Discord" />
+            <p>Discord</p>
+          </a>
+          <a href="https://www.instagram.com" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" />
+            <p>Instagram</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2025 Corsa — Feito com 💙 e JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
 </html>
